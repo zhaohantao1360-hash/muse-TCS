@@ -1,7 +1,7 @@
 # AWAvenue 去广告（Egern 模块）
 # 来源：TG-Twilight/AWAvenue-Ads-Rule 的 Surge RULE-SET 列表，由本脚本自动转换而来，请勿手动编辑。
-# 上游版本：1.7.9-release
-# 上游更新时间：2026-12-02 11:21:54 UTC+8
+# 上游版本：1.8.0-release
+# 上游更新时间：2026-12-26 14:43:03 UTC+8
 # 转换对照：Surge DOMAIN -> domain；DOMAIN-SUFFIX -> domain_suffix；
 # DOMAIN-KEYWORD -> domain_keyword；IP-CIDR -> ip_cidr + no_resolve: true；
 # RULE-SET 本身不带策略，本模块统一以 REJECT 策略装载。
@@ -164,6 +164,9 @@ rules:
       policy: REJECT
   - domain:
       match: ad.maoyan.com
+      policy: REJECT
+  - domain:
+      match: ad.nbxskeji.com
       policy: REJECT
   - domain:
       match: ad.partner.gifshow.com
@@ -952,6 +955,9 @@ rules:
       match: c.evidon.com
       policy: REJECT
   - domain:
+      match: c.gdt.qq.com
+      policy: REJECT
+  - domain:
       match: c.gj.qq.com
       policy: REJECT
   - domain:
@@ -962,6 +968,9 @@ rules:
       policy: REJECT
   - domain:
       match: c2.gdt.qq.com
+      policy: REJECT
+  - domain:
+      match: c3.gdt.qq.com
       policy: REJECT
   - domain:
       match: canvas-cdn.gdt.qq.com
@@ -2158,6 +2167,9 @@ rules:
       match: report.dxunion.cn
       policy: REJECT
   - domain:
+      match: report.shunchangzhixing.com
+      policy: REJECT
+  - domain:
       match: report.tencentmusic.com
       policy: REJECT
   - domain:
@@ -2251,6 +2263,9 @@ rules:
       match: sdk-ab-config.qquanquan.com
       policy: REJECT
   - domain:
+      match: sdk-adx.shanghailingye.cn
+      policy: REJECT
+  - domain:
       match: sdk-cache.video.ptqy.gitv.tv
       policy: REJECT
   - domain:
@@ -2320,6 +2335,9 @@ rules:
       match: sdkconfig.video.qq.com
       policy: REJECT
   - domain:
+      match: sdkg.fancyapi.com
+      policy: REJECT
+  - domain:
       match: sdklog.zhangyuyidong.cn
       policy: REJECT
   - domain:
@@ -2369,6 +2387,9 @@ rules:
       policy: REJECT
   - domain:
       match: sf3-fe-tos.pglstatp-toutiao.com
+      policy: REJECT
+  - domain:
+      match: sf6-fe-tos.pglstatp-toutiao.com
       policy: REJECT
   - domain:
       match: shihuo-new.log.shihuocdn.cn
@@ -2429,6 +2450,9 @@ rules:
       policy: REJECT
   - domain:
       match: static.ads-twitter.com
+      policy: REJECT
+  - domain:
+      match: static.fancyapi.com
       policy: REJECT
   - domain:
       match: statichf.shihuocdn.cn
@@ -2551,6 +2575,9 @@ rules:
       match: tk.statisticslinks.com
       policy: REJECT
   - domain:
+      match: tm.sigmob.cn
+      policy: REJECT
+  - domain:
       match: tmead.y.qq.com
       policy: REJECT
   - domain:
@@ -2659,6 +2686,9 @@ rules:
       match: tracking.rus.miui.com
       policy: REJECT
   - domain:
+      match: tstatic.66mobi.com
+      policy: REJECT
+  - domain:
       match: tuiguang.meitu.com
       policy: REJECT
   - domain:
@@ -2704,6 +2734,9 @@ rules:
       match: ulog-sdk.gifshow.com
       policy: REJECT
   - domain:
+      match: ulog-sdk.ksapisrv.com
+      policy: REJECT
+  - domain:
       match: ulogjs.gifshow.com
       policy: REJECT
   - domain:
@@ -2726,6 +2759,9 @@ rules:
       policy: REJECT
   - domain:
       match: union-record.oss-cn-zhangjiakou.aliyuncs.com
+      policy: REJECT
+  - domain:
+      match: union.eff.qq.com
       policy: REJECT
   - domain:
       match: unityads.unity3d.com
@@ -2767,6 +2803,9 @@ rules:
       match: v.adx.hubcloud.com.cn
       policy: REJECT
   - domain:
+      match: v.gdt.qq.com
+      policy: REJECT
+  - domain:
       match: v1-ad.video.yximgs.com
       policy: REJECT
   - domain:
@@ -2789,6 +2828,9 @@ rules:
       policy: REJECT
   - domain:
       match: v3.gdt.qq.com
+      policy: REJECT
+  - domain:
+      match: v3mi.gdt.qq.com
       policy: REJECT
   - domain:
       match: vd6.l.qq.com
@@ -2991,6 +3033,12 @@ rules:
       policy: REJECT
   - domain_suffix:
       match: data.hicloud.com
+      policy: REJECT
+  - domain_suffix:
+      match: fancyapi.com
+      policy: REJECT
+  - domain_suffix:
+      match: pglstatp-toutiao.com
       policy: REJECT
   - domain_suffix:
       match: ubixioe.com

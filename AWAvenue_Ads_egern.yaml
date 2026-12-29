@@ -1,7 +1,7 @@
 # AWAvenue 去广告（Egern 模块）
 # 来源：TG-Twilight/AWAvenue-Ads-Rule 的 Surge RULE-SET 列表，由本脚本自动转换而来，请勿手动编辑。
 # 上游版本：1.8.0-release
-# 上游更新时间：2026-12-26 14:43:03 UTC+8
+# 上游更新时间：2026-12-29 02:52:01 UTC+8
 # 转换对照：Surge DOMAIN -> domain；DOMAIN-SUFFIX -> domain_suffix；
 # DOMAIN-KEYWORD -> domain_keyword；IP-CIDR -> ip_cidr + no_resolve: true；
 # RULE-SET 本身不带策略，本模块统一以 REJECT 策略装载。
@@ -358,9 +358,6 @@ rules:
       match: ads.finance.yahoo.com
       policy: REJECT
   - domain:
-      match: ads.google.cn
-      policy: REJECT
-  - domain:
       match: ads.huan.tv
       policy: REJECT
   - domain:
@@ -443,9 +440,6 @@ rules:
       policy: REJECT
   - domain:
       match: adsebs.ximalaya.com
-      policy: REJECT
-  - domain:
-      match: adsense.google.cn
       policy: REJECT
   - domain:
       match: adserver.unityads.unity3d.com
@@ -676,6 +670,9 @@ rules:
       match: analytics.adjust.cn
       policy: REJECT
   - domain:
+      match: analytics.map.qq.com
+      policy: REJECT
+  - domain:
       match: analytics.oceanengine.com
       policy: REJECT
   - domain:
@@ -695,6 +692,9 @@ rules:
       policy: REJECT
   - domain:
       match: analytics.tiktok.com
+      policy: REJECT
+  - domain:
+      match: analytics.us.tiktok.com
       policy: REJECT
   - domain:
       match: analytics.woozooo.com
@@ -883,6 +883,9 @@ rules:
       match: bdcdncnc.inter.71edge.com
       policy: REJECT
   - domain:
+      match: bdlog.tanx.com
+      policy: REJECT
+  - domain:
       match: beacon-api.aliyuncs.com
       policy: REJECT
   - domain:
@@ -910,9 +913,6 @@ rules:
       match: bid.shanghailingye.cn
       policy: REJECT
   - domain:
-      match: biz.weibo.com
-      policy: REJECT
-  - domain:
       match: bj-td-menta-01-callback.advlion.com
       policy: REJECT
   - domain:
@@ -928,7 +928,13 @@ rules:
       match: bootpreload.uve.weibo.com
       policy: REJECT
   - domain:
+      match: bootrealtime.uve.weibo.com
+      policy: REJECT
+  - domain:
       match: brandadsstatic.vivo.com.cn
+      policy: REJECT
+  - domain:
+      match: brandvideo.biz.weibo.com
       policy: REJECT
   - domain:
       match: browser.events.data.msn.cn
@@ -1022,6 +1028,9 @@ rules:
       policy: REJECT
   - domain:
       match: chat1.jd.com
+      policy: REJECT
+  - domain:
+      match: cheka.biz.weibo.com
       policy: REJECT
   - domain:
       match: chiq-cloud.com
@@ -1243,6 +1252,9 @@ rules:
       match: eventv1.leidong.rayenergytech.com
       policy: REJECT
   - domain:
+      match: ex.m.jd.com
+      policy: REJECT
+  - domain:
       match: fancyapi.com
       policy: REJECT
   - domain:
@@ -1292,9 +1304,6 @@ rules:
       policy: REJECT
   - domain:
       match: gdfp.gifshow.com
-      policy: REJECT
-  - domain:
-      match: gemini.yahoo.com
       policy: REJECT
   - domain:
       match: geo.yahoo.com
@@ -1480,6 +1489,9 @@ rules:
       match: ii.gdt.qq.com
       policy: REJECT
   - domain:
+      match: im-x.jd.com
+      policy: REJECT
+  - domain:
       match: image-ad.sm.cn
       policy: REJECT
   - domain:
@@ -1565,6 +1577,9 @@ rules:
       policy: REJECT
   - domain:
       match: jswebcollects.kugou.com
+      policy: REJECT
+  - domain:
+      match: kadmimage.biz.weibo.com
       policy: REJECT
   - domain:
       match: kde.qq.com
@@ -2125,6 +2140,12 @@ rules:
       match: pos.baidu.com
       policy: REJECT
   - domain:
+      match: preload-click.uve.weibo.com
+      policy: REJECT
+  - domain:
+      match: preload-impression.uve.weibo.com
+      policy: REJECT
+  - domain:
       match: prod-mediate-events.applovin.com
       policy: REJECT
   - domain:
@@ -2311,6 +2332,9 @@ rules:
       match: sdk.zhangyuyidong.cn
       policy: REJECT
   - domain:
+      match: sdkaction.biz.weibo.com
+      policy: REJECT
+  - domain:
       match: sdkapi.cloooud.com
       policy: REJECT
   - domain:
@@ -2318,6 +2342,12 @@ rules:
       policy: REJECT
   - domain:
       match: sdkauth.hpplay.cn
+      policy: REJECT
+  - domain:
+      match: sdkclick.biz.weibo.com
+      policy: REJECT
+  - domain:
+      match: sdkclick.uve.weibo.com
       policy: REJECT
   - domain:
       match: sdkconf.avlyun.com
@@ -2339,6 +2369,9 @@ rules:
       policy: REJECT
   - domain:
       match: sdklog.zhangyuyidong.cn
+      policy: REJECT
+  - domain:
+      match: sdkmonitor.biz.weibo.com
       policy: REJECT
   - domain:
       match: sdkoptedge.chinanetcenter.com
@@ -2371,6 +2404,9 @@ rules:
       match: securepubads.g.doubleclick.net
       policy: REJECT
   - domain:
+      match: seeds-sina.xycdn.com
+      policy: REJECT
+  - domain:
       match: sensors-log.dongqiudi.com
       policy: REJECT
   - domain:
@@ -2390,6 +2426,9 @@ rules:
       policy: REJECT
   - domain:
       match: sf6-fe-tos.pglstatp-toutiao.com
+      policy: REJECT
+  - domain:
+      match: sh.jd.com
       policy: REJECT
   - domain:
       match: shihuo-new.log.shihuocdn.cn
@@ -2474,6 +2513,9 @@ rules:
       policy: REJECT
   - domain:
       match: success.ctobsnssdk.com
+      policy: REJECT
+  - domain:
+      match: sugar.zhihu.com
       policy: REJECT
   - domain:
       match: supply.inmobicdn.net
@@ -2633,6 +2675,9 @@ rules:
       policy: REJECT
   - domain:
       match: toblog.ctobsnssdk.com
+      policy: REJECT
+  - domain:
+      match: toblog.volceapplog.com
       policy: REJECT
   - domain:
       match: tpa-hcdn.iqiyi.com
@@ -2866,6 +2911,9 @@ rules:
       match: volc.bj.ad.track.66mobi.com
       policy: REJECT
   - domain:
+      match: vs.biz.weibo.com
+      policy: REJECT
+  - domain:
       match: vungle.com
       policy: REJECT
   - domain:
@@ -2885,6 +2933,12 @@ rules:
       policy: REJECT
   - domain:
       match: watson.telemetry.microsoft.com
+      policy: REJECT
+  - domain:
+      match: wbapp.mobile.sina.cn
+      policy: REJECT
+  - domain:
+      match: wbapp.uve.weibo.com
       policy: REJECT
   - domain:
       match: wcp.taobao.com

@@ -1,7 +1,7 @@
 # AWAvenue 去广告（Egern 模块）
 # 来源：TG-Twilight/AWAvenue-Ads-Rule 的 Surge RULE-SET 列表，由本脚本自动转换而来，请勿手动编辑。
 # 上游版本：1.8.0-release
-# 上游更新时间：2026-12-29 02:52:01 UTC+8
+# 上游更新时间：2026-12-30 22:03:39 UTC+8
 # 转换对照：Surge DOMAIN -> domain；DOMAIN-SUFFIX -> domain_suffix；
 # DOMAIN-KEYWORD -> domain_keyword；IP-CIDR -> ip_cidr + no_resolve: true；
 # RULE-SET 本身不带策略，本模块统一以 REJECT 策略装载。
@@ -919,6 +919,9 @@ rules:
       match: bj.ad.track.66mobi.com
       policy: REJECT
   - domain:
+      match: bjuser.jpush.cn
+      policy: REJECT
+  - domain:
       match: books-analytics-events.apple.com
       policy: REJECT
   - domain:
@@ -1024,6 +1027,12 @@ rules:
       match: cdn.ynuf.aliapp.org
       policy: REJECT
   - domain:
+      match: ce3e75d5-ipv6.jpush.cn
+      policy: REJECT
+  - domain:
+      match: ce3e75d5.jpush.cn
+      policy: REJECT
+  - domain:
       match: cfg.imtt.qq.com
       policy: REJECT
   - domain:
@@ -1100,6 +1109,9 @@ rules:
       policy: REJECT
   - domain:
       match: config.inmobi.com
+      policy: REJECT
+  - domain:
+      match: config.jpush.cn
       policy: REJECT
   - domain:
       match: config.unityads.unity3d.com
@@ -1492,6 +1504,9 @@ rules:
       match: im-x.jd.com
       policy: REJECT
   - domain:
+      match: im64.jpush.cn
+      policy: REJECT
+  - domain:
       match: image-ad.sm.cn
       policy: REJECT
   - domain:
@@ -1561,13 +1576,7 @@ rules:
       match: janapi.jd.com
       policy: REJECT
   - domain:
-      match: jiguang.cn
-      policy: REJECT
-  - domain:
       match: jp.ad.gameley.com
-      policy: REJECT
-  - domain:
-      match: jpush.cn
       policy: REJECT
   - domain:
       match: jpush.html5.qq.com
@@ -2254,6 +2263,9 @@ rules:
       match: s.amazon-adsystem.com
       policy: REJECT
   - domain:
+      match: s.jpush.cn
+      policy: REJECT
+  - domain:
       match: s1.cdn-sg.advlion.com
       policy: REJECT
   - domain:
@@ -2443,6 +2455,9 @@ rules:
       match: sigmob.com
       policy: REJECT
   - domain:
+      match: sis-ipv6.jpush.cn
+      policy: REJECT
+  - domain:
       match: skdisplay.jd.com
       policy: REJECT
   - domain:
@@ -2473,6 +2488,12 @@ rules:
       match: ssapi.anythinktech.com
       policy: REJECT
   - domain:
+      match: ssp-sdk-api.jiguang.cn
+      policy: REJECT
+  - domain:
+      match: ssp-sdk-status.jiguang.cn
+      policy: REJECT
+  - domain:
       match: ssp.cloooud.com
       policy: REJECT
   - domain:
@@ -2498,6 +2519,12 @@ rules:
       policy: REJECT
   - domain:
       match: statics.woozooo.com
+      policy: REJECT
+  - domain:
+      match: stats-ipv6.jpush.cn
+      policy: REJECT
+  - domain:
+      match: stats.jpush.cn
       policy: REJECT
   - domain:
       match: stats.wp.com
@@ -2731,6 +2758,9 @@ rules:
       match: tracking.rus.miui.com
       policy: REJECT
   - domain:
+      match: tsis.jpush.cn
+      policy: REJECT
+  - domain:
       match: tstatic.66mobi.com
       policy: REJECT
   - domain:
@@ -2831,6 +2861,9 @@ rules:
       policy: REJECT
   - domain:
       match: us.l.qq.com
+      policy: REJECT
+  - domain:
+      match: user.jpush.cn
       policy: REJECT
   - domain:
       match: usr-api.aiclk.com
